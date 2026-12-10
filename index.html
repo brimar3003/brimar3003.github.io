@@ -1,282 +1,639 @@
-
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-
-    <title>Portfolio of Brian Marquez</title>
-
-    <link rel="stylesheet" href="css/bootstrap.min.css">
-    <link rel="stylesheet" href="css/unicons.css">
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-
-    <link rel="stylesheet" href="css/tooplate-style.css">
-  </head>
-
-  <body>
-
-    <nav class="navbar navbar-expand-sm navbar-light">
-        <div class="container">
-            <a class="navbar-brand" href="index.html">Brian Marquez</a>
-
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-                <span class="navbar-toggler-icon"></span>
-                <span class="navbar-toggler-icon"></span>
-            </button>
-
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav mx-auto">
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link"><span data-hover="About">About</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#project" class="nav-link"><span data-hover="Projects">Projects</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#resume" class="nav-link"><span data-hover="Resume">Resume</span></a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#contact" class="nav-link"><span data-hover="Contact">Contact</span></a>
-                    </li>
-                </ul>
-
-                <ul class="navbar-nav ml-lg-auto">
-                    <div class="ml-lg-4">
-                      <div class="color-mode d-lg-flex justify-content-center align-items-center">
-                        <i class="color-mode-icon"></i>
-                      </div>
-                    </div>
-                </ul>
-            </div>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Bryan Ernesto Punina Marquez — Full Stack & Mobile Developer">
+    <title>Bryan Ernesto Punina Marquez — Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+          rel="stylesheet">
+    <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+<div class="progress"></div>
+<header>
+    <nav class="nav wrap"><a class="brand" href="#home"><strong>BP<span>.</span></strong><small>BRYAN PUNINA<br><i>DEVELOPER</i></small></a>
+        <div class="nav-links"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a><a
+                href="#experience">Experience</a></div>
+        <div class="language-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="es">ES</button>
+            <button type="button" data-lang="en" class="active">EN</button>
         </div>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+        <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
     </nav>
-
-    <!-- ABOUT -->
-    <section class="about full-screen d-lg-flex justify-content-center align-items-center" id="about">
-        <div class="container">
-            <div class="row">
-                
-                <div class="col-lg-7 col-md-12 col-12 d-flex align-items-center">
-                    <div class="about-text">
-                        <small class="small-text">Welcome to <span class="mobile-block">my portfolio website!</span></small>
-                        <h1 class="animated animated-text">
-                            <span class="mr-2">Hey there, I'm</span>
-                                <div class="animated-info">
-                                    <span style="color: #ffc200;">Software Developer</span>
-<!--                                    <span class="animated-item">Brian Marquez</span>-->
-<!--                                    <span class="animated-item">Software Developer</span>-->
-                                </div>
-                        </h1>
-
-                        <p>Embarking on the journey to create a successful product is a formidable challenge that requires a unique blend of skills, dedication, and innovation. In this dynamic landscape, I find myself propelled by an abundance of energy and a genuine love for the intricacies of web development. The process of bringing an idea to fruition, navigating through the complexities of design, coding, and user experience, is a thrilling adventure that I wholeheartedly embrace. My commitment to excellence, coupled with a deep-seated passion for crafting meaningful digital experiences, drives me to push boundaries and overcome obstacles in the pursuit of building exceptional products that leave a lasting impact.</p>
-                        
-                        <div class="custom-btn-group mt-4">
-                          <a href="https://drive.google.com/file/d/1--DQ1IprhyjuTFwa3nYO9haUCo11wTPM/view?usp=drive_link" class="btn mr-lg-2 custom-btn" target="_blank"><i class='uil uil-file-alt'></i> Download Resume</a>
+    <div class="mobile-menu"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Work</a><a
+            href="#experience">Experience</a><a href="#contact">Contact</a></div>
+</header>
+<main>
+    <section class="hero wrap" id="home">
+        <div class="hero-copy reveal">
+            <div class="eyebrow"><b></b> OPEN TO WORK <span></span> QUITO, ECUADOR · UTC−5</div>
+            <h1>Building digital<br>experiences.<br><em>Engineering reliable solutions.</em></h1>
+            <div class="hero-name">BRYAN ERNESTO PUNINA MARQUEZ <span>/</span> FULL STACK & MOBILE DEVELOPER</div>
+            <p><span
+                    data-en="Six years building mobile apps, web platforms and reliable solutions for banking, financial and business needs."
+                    data-es="Seis años creando aplicaciones móviles, plataformas web y soluciones confiables para los sectores bancario, financiero y empresarial.">Six years building mobile apps, web platforms and reliable solutions for banking, financial and business needs.</span>
+            </p>
+            <div class="actions"><a class="button primary" href="#work">Explore my work <span>↗</span></a><a
+                    class="button secondary" id="cv-download"
+                    href="images/Bryan_Punina_EN.pdf" download>Download CV <span>↓</span></a><a class="button tertiary"
+                                                                                    href="#contact">Contact
+                <span>↗</span></a></div>
+            <div class="hero-social"><a href="https://github.com/brimar3003" target="_blank" rel="noopener">GITHUB ↗</a><a
+                    href="https://linkedin.com/in/bryan-punina-67801b212/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+            </div>
+            <div class="hero-foot">SCROLL TO EXPLORE <span></span> 01 / 05</div>
+        </div>
+        <div class="hero-art" aria-label="Conceptual illustration of web and mobile interfaces">
+            <div class="orbit"></div>
+            <div class="code-float">✳ &nbsp; &lt; build /&gt;</div>
+            <div class="dashboard">
+                <div class="dash-top">✳ &nbsp; <b>workspace</b><span>•••</span></div>
+                <div class="dash-body">
+                    <div class="dash-side">◈<br>—<br>—<br>—</div>
+                    <div class="dash-main"><small>OVERVIEW</small>
+                        <h3>Your performance</h3>
+                        <p>A clear view of what matters.</p>
+                        <div class="dash-stats">
+                            <div><small>ACTIVITY</small><strong>24.8k</strong><i>↗ 12.4%</i></div>
+                            <div><small>ENGAGEMENT</small><strong>86.2%</strong><i>↗ 8.2%</i></div>
+                        </div>
+                        <div class="chart">Activity overview <span>Monthly⌄</span>
+                            <svg viewBox="0 0 300 80" preserveAspectRatio="none">
+                                <path d="M0 70 C35 60 40 72 70 48 S105 60 135 38 S170 48 200 24 S240 35 300 5"
+                                      fill="none" stroke="#7caaff" stroke-width="2"/>
+                            </svg>
                         </div>
                     </div>
                 </div>
-
-                <div class="col-lg-5 col-md-12 col-12">
-                    <div class="about-image svg">
-                        <img src="images/undraw/software-development-company.svg" class="img-fluid" alt="svg image">
-                    </div>
+            </div>
+            <div class="phone">
+                <div class="speaker"></div>
+                <div class="phone-top">9:41 <span>•••</span></div>
+                <div class="phone-inner">
+                    <div class="phone-logo">✳</div>
+                    <small>YOUR SPACE</small>
+                    <h3>Good morning,<br>Alex <em>✳</em></h3>
+                    <p>Here's your overview.</p>
+                    <div class="balance"><small>TOTAL BALANCE</small><strong>$24,680<span>.00</span></strong><small>↗
+                        &nbsp; Your activity is looking good</small></div>
+                    <div class="phone-row">Recent activity <span>See all</span></div>
+                    <div class="phone-item">↗ &nbsp; Transfer <span>− $240</span></div>
+                    <div class="phone-item">◈ &nbsp; Payment <span>− $85</span></div>
                 </div>
-
+                <div class="phone-bottom">⌂　　 ◫　　 ◉　　 ♙</div>
+            </div>
+            <div class="android-phone">
+                <div class="android-camera"></div>
+                <small>ANDROID</small><strong>Connected<br>experiences.</strong>
+                <div class="android-card">◈ &nbsp; Secure access<br><br>───────<br>─────</div>
+            </div>
+            <div class="integration-line line-one"></div>
+            <div class="integration-line line-two"></div>
+            <div class="arch-chip chip-api">{ } API</div>
+            <div class="arch-chip chip-db">◫ DATA</div>
+            <div class="badge"><b>✦</b>
+                <div>Thoughtful by design<small>Built for real people</small></div>
+            </div>
+            <div class="art-caption">DESIGN MEETS ENGINEERING &nbsp; ✳</div>
+        </div>
+    </section>
+    <section class="metrics wrap reveal">
+        <div><strong>06<span>+</span></strong>
+            <p><span data-en="YEARS OF EXPERIENCE" data-es="AÑOS DE EXPERIENCIA">YEARS OF<br>EXPERIENCE</span></p></div>
+        <div><strong>01<span> / </span>∞</strong>
+            <p><span data-en="MULTIPLATFORM DEVELOPMENT" data-es="DESARROLLO MULTIPLATAFORMA">MULTIPLATFORM<br>DEVELOPMENT</span>
+            </p></div>
+        <div><strong>✳</strong>
+            <p><span data-en="ENTERPRISE SOLUTIONS" data-es="SOLUCIONES EMPRESARIALES">ENTERPRISE<br>SOLUTIONS</span>
+            </p></div>
+        <div><strong>↗</strong>
+            <p><span data-en="FINANCIAL SECTOR EXPERIENCE" data-es="EXPERIENCIA EN EL SECTOR FINANCIERO">FINANCIAL SECTOR<br>EXPERIENCE</span>
+            </p></div>
+        <div class="metrics-note">BUILDING WITH PURPOSE<br><span>DESIGNED TO MAKE AN IMPACT</span></div>
+    </section>
+    <section class="section wrap" id="about">
+        <div class="section-index">01 / ABOUT <span></span></div>
+        <div class="about-grid">
+            <div class="about-visual reveal">
+                <div class="portrait">
+                    <img class="portrait-photo" src="images/bryan-punina.jpg" alt="Bryan Ernesto Punina Marquez" loading="lazy">
+                    <div class="portrait-bottom">BRYAN ERNESTO<br>PUNINA MARQUEZ <b>✳</b></div>
+                </div>
+                <div class="visual-label">QUITO, ECUADOR &nbsp; ↗</div>
+            </div>
+            <div class="about-copy reveal">
+                <div class="kicker"><span data-en="THE PERSON BEHIND THE CODE" data-es="LA PERSONA DETRÁS DEL CÓDIGO">THE PERSON BEHIND THE CODE</span>
+                    <span>✳</span></div>
+                <h2><span data-en="Beyond the Code." data-es="Más allá del código.">Beyond the Code.</span></h2><h4>
+                <span data-en="From business needs to dependable digital experiences."
+                      data-es="De las necesidades de negocio a experiencias digitales confiables.">From business needs to dependable digital experiences.</span>
+            </h4>
+                <p><span
+                        data-en="I am a Full Stack and Mobile Developer with six years of experience, including freelance projects, building technology for banking, financial, commercial and enterprise sectors."
+                        data-es="Soy desarrollador Full Stack y Mobile con seis años de experiencia, incluyendo proyectos freelance, creando soluciones para los sectores bancario, financiero, comercial y empresarial.">I am a Full Stack and Mobile Developer with six years of experience, including freelance projects, building technology for banking, financial, commercial and enterprise sectors.</span>
+                </p>
+                <p><span
+                        data-en="My work spans native Android and iOS apps, secure APIs, microservices, administrative platforms, databases and deployment. I turn business needs into secure, scalable and maintainable solutions with thoughtful software architecture."
+                        data-es="Mi experiencia abarca aplicaciones nativas para Android e iOS, APIs seguras, microservicios, plataformas administrativas, bases de datos y despliegue. Transformo necesidades de negocio en soluciones seguras, escalables y mantenibles con buenas prácticas de arquitectura.">My work spans native Android and iOS apps, secure APIs, microservices, administrative platforms, databases and deployment. I turn business needs into secure, scalable and maintainable solutions with thoughtful software architecture.</span>
+                </p>
+                <div class="specialty-row"><span>06+ <span data-en="YEARS" data-es="AÑOS">YEARS</span></span><span>MOBILE</span><span>FULL STACK</span><span>FINTECH</span>
+                </div>
             </div>
         </div>
     </section>
-
-    <!-- PROJECTS -->
-    <section class="project py-5" id="project">
-        <div class="container">
-                
-                <div class="row">
-                  <div class="col-lg-11 text-center mx-auto col-12">
-
-                      <div class="col-lg-8 mx-auto">
-                        <h2>My Recent Works</h2>
-                      </div>
-
-                      <div class="owl-carousel owl-theme">
-                        <div class="item">
-                          <div class="project-info">
-                            <img src="images/project/p1.jpg" class="img-fluid" alt="project image">
-                          </div>
-                        </div>
-
-                        <div class="item">
-                          <div class="project-info">
-                            <img src="images/project/p2.jpg" class="img-fluid" alt="project image">
-                          </div>
-                        </div>
-
-                        <div class="item">
-                          <div class="project-info">
-                            <img src="images/project/p3.jpg" class="img-fluid" alt="project image">
-                          </div>
-                        </div>
-                      </div>
-
-                  </div>
-                </div>
-        </div>
-    </section>
-
-    <!-- FEATURES -->
-    <section class="resume py-5 d-lg-flex justify-content-center align-items-center" id="resume">
-        <div class="container">
-            <div class="row">
-
-                <div class="col-lg-6 col-12">
-                    <h2 class="mb-4">About me</h2>
-
-                    <div class="about-text" style="text-align: justify;">
-                        <p>Passionate web developer dedicated to crafting visually stunning and seamlessly functional websites. Armed with a robust foundation in web development, I am consistently expanding my skill set by delving into the latest technologies. As a self-taught developer, I thrive on seeking out and conquering new challenges that push the boundaries of my expertise.<br/><br>
-                            Beyond coding, I find joy in the exhilaration of riding a bike, the immersive world of video games, and the excitement of soccer matches. I am not just enthusiastic about technology; I am equally eager to connect with new individuals, exchange ideas, and continuously learn from diverse experiences. In essence, my journey extends beyond the code, as I embrace the multifaceted aspects of life with curiosity and an unwavering desire for personal and professional growth.</p>
+    <section class="section alt" id="expertise">
+        <div class="wrap">
+            <div class="section-index">02 / EXPERTISE <span></span></div>
+            <div class="section-heading reveal">
+                <div>
+                    <div class="kicker">THE TOOLKIT <span>✳</span></div>
+                    <h2><span data-en="Built with intention."
+                              data-es="Creado con intención.">Built with intention.</span><br><em><span
+                            data-en="Powered by technology."
+                            data-es="Impulsado por tecnología.">Powered by technology.</span></em></h2></div>
+                <p><span data-en="A versatile toolkit across the entire product lifecycle."
+                         data-es="Un conjunto versátil de tecnologías para todo el ciclo de vida del producto.">A versatile toolkit across the entire product lifecycle.</span>
+                </p></div>
+            <div class="tech-grid bento reveal">
+                <article class="tech-card">
+                    <div class="card-top">01 / BACKEND <span>↗</span></div>
+                    <h3><span data-en="BACKEND" data-es="Backend">BACKEND</span></h3>
+                    <div class="tech-list"><span>Java</span><span>Spring Boot</span><span>PHP</span><span>Laravel</span><span>Node.js</span><span>NestJS</span><span>REST</span><span>GraphQL</span><span>JWT</span><span>RabbitMQ</span>
                     </div>
-                </div>
-
-                <div class="col-lg-6 col-12">
-                  <h2 class="mb-4">Languages and Frameworks</h2>
-
-                    <div class="timeline">
-                        <div class="timeline-wrapper">
-                             <div class="timeline-yr">
-                             </div>
-                             <div class="timeline-info">
-                                  <h3><span>Javascript</span>
-<!--                                      <small>Best Studio</small>-->
-                                  </h3>
-                                  <p>Node JS, React, React Native, Angular, Astro.</p>
-                             </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>Java</span>
-                                    <!--                                      <small>Best Studio</small>-->
-                                </h3>
-                                <p>Spring Boot, JavaServer Faces (JSF).</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>PHP</span>
-                                    <!--                                      <small>Best Studio</small>-->
-                                </h3>
-                                <p>Laravel, CodeIgniter.</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>Dart</span>
-                                    <!--                                      <small>Best Studio</small>-->
-                                </h3>
-                                <p>Flutter.</p>
-                            </div>
-                        </div>
-
-                        <div class="timeline-wrapper">
-                            <div class="timeline-yr">
-                            </div>
-                            <div class="timeline-info">
-                                <h3><span>C#</span>
-                                    <!--                                      <small>Best Studio</small>-->
-                                </h3>
-                                <p>ASP.Net.</p>
-                            </div>
-                        </div>
+                </article>
+                <article class="tech-card">
+                    <div class="card-top">02 / FRONTEND <span>↗</span></div>
+                    <h3><span data-en="FRONTEND" data-es="Frontend">FRONTEND</span></h3>
+                    <div class="tech-list">
+                        <span>React</span><span>Next.js</span><span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>Astro</span><span>Redux</span><span>HTML</span><span>CSS</span><span>Tailwind CSS</span><span>Bootstrap</span>
                     </div>
-                </div>
-                
+                </article>
+                <article class="tech-card">
+                    <div class="card-top">03 / MOBILE <span>↗</span></div>
+                    <h3><span data-en="MOBILE" data-es="Mobile">MOBILE</span></h3>
+                    <div class="tech-list">
+                        <span>Android</span><span>Java</span><span>Kotlin</span><span>iOS</span><span>Swift</span><span>React Native</span><span>Flutter</span><span>Jetpack Compose</span><span>Retrofit</span><span>Room</span>
+                    </div>
+                </article>
+                <article class="tech-card">
+                    <div class="card-top">04 / DATA <span>↗</span></div>
+                    <h3><span data-en="DATA" data-es="Bases de datos">DATA</span></h3>
+                    <div class="tech-list">
+                        <span>Oracle</span><span>PL/SQL</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Redis</span><span>Firebase</span><span>Supabase</span>
+                    </div>
+                </article>
+                <article class="tech-card">
+                    <div class="card-top">05 / DEVOPS & ARCHITECTURE <span>↗</span></div>
+                    <h3><span data-en="DEVOPS & ARCHITECTURE"
+                              data-es="DevOps y arquitectura">DEVOPS & ARCHITECTURE</span></h3>
+                    <div class="tech-list">
+                        <span>Git</span><span>GitHub</span><span>Docker</span><span>Jenkins</span><span>Nginx</span><span>Linux</span><span>CI/CD</span><span>MVVM</span><span>Clean Architecture</span><span>Scrum</span><span>Microservices</span><span>Unit & E2E Testing</span>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
-
-    <!-- CONTACT -->
-    <section class="contact py-5" id="contact">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-6 col-12">
-              <h2 class="mb-4">Interested to work together?</h2>
-
-              <p style="text-align: justify;">I am consistently intrigued by new and exciting projects, and I welcome the opportunity to engage in conversations. If you're keen on discussing ideas or projects, please feel free to reach out. I'd love to connect with you.</p>
-              <div class="custom-btn-group mt-4">
-                  <a href="mailto:brianmarquez3003@gmail.com" class="btn mr-lg-2 custom-btn"><i class='uil uil-envelope-alt'></i></a>
-              </div>
-          </div>
-
-          <div class="col-lg-6 col-12">
-            <div class="contact-form">
-              <form action="https://formspree.io/f/mwkgpbpj"
-                    method="POST">
-                <div class="row">
-                  <div class="col-lg-6 col-12">
-                    <input type="text" class="form-control" name="name" placeholder="Your Name" id="name">
-                  </div>
-
-                  <div class="col-lg-6 col-12">
-                    <input type="email" class="form-control" name="email" placeholder="Email" id="email">
-                  </div>
-
-                  <div class="col-12">
-                    <textarea name="message" rows="6" class="form-control" id="message" placeholder="Message"></textarea>
-                  </div>
-
-                  <div class="ml-lg-auto col-lg-5 col-12">
-                    <input type="submit" class="form-control submit-btn" value="Let's talk">
-                  </div>
-                </div>
-              </form>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <hr style="border-bottom: 1px solid #5b5b5b;"/>
-    <!-- FOOTER -->
-     <footer class="footer py-5">
-          <div class="container">
-               <div class="row">
-
-                    <div class="col-lg-12 col-12 text-center">
-                        <a href="https://github.com/brimar3003" target="_blank" style="font-size: 18pt; color: #5b5b5b;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.247a10 10 0 0 0-3.162 19.487c.5.088.687-.212.687-.475c0-.237-.012-1.025-.012-1.862c-2.513.462-3.163-.613-3.363-1.175a3.636 3.636 0 0 0-1.025-1.413c-.35-.187-.85-.65-.013-.662a2.001 2.001 0 0 1 1.538 1.025a2.137 2.137 0 0 0 2.912.825a2.104 2.104 0 0 1 .638-1.338c-2.225-.25-4.55-1.112-4.55-4.937a3.892 3.892 0 0 1 1.025-2.688a3.594 3.594 0 0 1 .1-2.65s.837-.262 2.75 1.025a9.427 9.427 0 0 1 5 0c1.912-1.3 2.75-1.025 2.75-1.025a3.593 3.593 0 0 1 .1 2.65a3.869 3.869 0 0 1 1.025 2.688c0 3.837-2.338 4.687-4.562 4.937a2.368 2.368 0 0 1 .674 1.85c0 1.338-.012 2.413-.012 2.75c0 .263.187.575.687.475A10.005 10.005 0 0 0 12 2.247"/></svg>
-                        </a>
-
-                        <a href="https://www.linkedin.com/in/brian-marquez-67801b212/" target="_blank" style="font-size: 18pt; color: #5b5b5b;">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M20.47 2H3.53a1.45 1.45 0 0 0-1.47 1.43v17.14A1.45 1.45 0 0 0 3.53 22h16.94a1.45 1.45 0 0 0 1.47-1.43V3.43A1.45 1.45 0 0 0 20.47 2M8.09 18.74h-3v-9h3ZM6.59 8.48a1.56 1.56 0 1 1 0-3.12a1.57 1.57 0 1 1 0 3.12m12.32 10.26h-3v-4.83c0-1.21-.43-2-1.52-2A1.65 1.65 0 0 0 12.85 13a2 2 0 0 0-.1.73v5h-3v-9h3V11a3 3 0 0 1 2.71-1.5c2 0 3.45 1.29 3.45 4.06Z"/></svg>
-                        </a>
+    <section class="section wrap" id="work">
+        <div class="section-index">03 / SELECTED WORK <span></span></div>
+        <div class="section-heading reveal">
+            <div>
+                <div class="kicker">A SELECTION OF WORK <span>✳</span></div>
+                <h2><span data-en="Selected Work." data-es="Proyectos destacados.">Selected Work.</span></h2></div>
+            <p><span data-en="A closer look at the problems, solutions and layers behind the work."
+                     data-es="Una mirada a los problemas, soluciones y capas detrás de cada proyecto.">A closer look at the problems, solutions and layers behind the work.</span>
+            </p></div>
+        <div class="case-grid">
+            <article class="case-card reveal">
+                <div class="case-cover cover-0">
+                    <div class="case-screen"><small>CONCEPTUAL INTERFACE / 01</small>
+                        <div class="case-screen-head">✳ <span>•••</span></div>
+                        <div class="screen-lines"><i></i><i></i><i></i></div>
+                        <div class="screen-panels"><i></i><i></i><i></i></div>
+                        <div class="screen-chart">▁▂▃▂▄▃▅▄▆▅▇</div>
                     </div>
-                    
-               </div>
-          </div>
-     </footer>
-
-    <script src="js/jquery-3.3.1.min.js"></script>
-    <script src="js/popper.min.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/Headroom.js"></script>
-    <script src="js/jQuery.headroom.js"></script>
-    <script src="js/owl.carousel.min.js"></script>
-    <script src="js/smoothscroll.js"></script>
-    <script src="js/custom.js"></script>
-
-  </body>
+                    <span class="cover-label">BANKING / MOBILE &nbsp; / &nbsp; CONCEPT</span></div>
+                <div class="case-body">
+                    <div class="project-number">01 / BANKING / MOBILE</div>
+                    <h3><span data-en="Banking applications"
+                              data-es="Aplicaciones bancarias">Banking applications</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Deliver secure, accessible transactional experiences on mobile."
+                                      data-es="Brindar experiencias transaccionales móviles seguras y accesibles.">Deliver secure, accessible transactional experiences on mobile.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCIÓN">SOLUTION</span></dt>
+                            <dd><span
+                                    data-en="Native Android and iOS applications with secure sessions and REST integration."
+                                    data-es="Aplicaciones nativas Android e iOS con sesiones seguras e integración REST.">Native Android and iOS applications with secure sessions and REST integration.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACIÓN">MY ROLE</span></dt>
+                            <dd><span data-en="Mobile development, integration and testing."
+                                      data-es="Desarrollo móvil, integración y pruebas.">Mobile development, integration and testing.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">Java · Kotlin · Swift · REST · MVVM</div>
+                    <div class="case-architecture">MOBILE → REST API → TRANSACTIONS</div>
+                </div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover cover-1">
+                    <div class="case-screen"><small>CONCEPTUAL INTERFACE / 02</small>
+                        <div class="case-screen-head">✳ <span>•••</span></div>
+                        <div class="screen-lines"><i></i><i></i><i></i></div>
+                        <div class="screen-panels"><i></i><i></i><i></i></div>
+                        <div class="screen-chart">▁▂▃▂▄▃▅▄▆▅▇</div>
+                    </div>
+                    <span class="cover-label">ENTERPRISE / FINANCE &nbsp; / &nbsp; CONCEPT</span></div>
+                <div class="case-body">
+                    <div class="project-number">02 / ENTERPRISE / FINANCE</div>
+                    <h3><span data-en="Financial management" data-es="Gestión financiera">Financial management</span>
+                    </h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Support complex financial and budget workflows."
+                                      data-es="Apoyar procesos financieros y presupuestarios complejos.">Support complex financial and budget workflows.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCIÓN">SOLUTION</span></dt>
+                            <dd><span
+                                    data-en="Administrative systems with role-based access, reporting and database integration."
+                                    data-es="Sistemas administrativos con acceso por roles, reportes e integración de bases de datos.">Administrative systems with role-based access, reporting and database integration.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACIÓN">MY ROLE</span></dt>
+                            <dd><span data-en="Full Stack development, integrations and deployment."
+                                      data-es="Desarrollo Full Stack, integraciones y despliegue.">Full Stack development, integrations and deployment.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">NestJS · Next.js · Oracle · PostgreSQL</div>
+                    <div class="case-architecture">WEB → API → FINANCIAL DATA</div>
+                </div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover cover-2">
+                    <div class="case-screen"><small>CONCEPTUAL INTERFACE / 03</small>
+                        <div class="case-screen-head">✳ <span>•••</span></div>
+                        <div class="screen-lines"><i></i><i></i><i></i></div>
+                        <div class="screen-panels"><i></i><i></i><i></i></div>
+                        <div class="screen-chart">▁▂▃▂▄▃▅▄▆▅▇</div>
+                    </div>
+                    <span class="cover-label">COMMERCE / INTEGRATION &nbsp; / &nbsp; CONCEPT</span></div>
+                <div class="case-body">
+                    <div class="project-number">03 / COMMERCE / INTEGRATION</div>
+                    <h3><span data-en="Electronic invoicing"
+                              data-es="Facturación electrónica">Electronic invoicing</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Connect commercial workflows with invoicing services."
+                                      data-es="Conectar procesos comerciales con servicios de facturación.">Connect commercial workflows with invoicing services.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCIÓN">SOLUTION</span></dt>
+                            <dd><span data-en="Commercial applications integrating electronic invoicing services."
+                                      data-es="Aplicaciones comerciales integradas con servicios de facturación electrónica.">Commercial applications integrating electronic invoicing services.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACIÓN">MY ROLE</span></dt>
+                            <dd><span data-en="Full Stack development and service integration."
+                                      data-es="Desarrollo Full Stack e integración de servicios.">Full Stack development and service integration.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">Java · Spring Boot · React</div>
+                    <div class="case-architecture">COMMERCE → SERVICES → INVOICING</div>
+                </div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover cover-3">
+                    <div class="case-screen"><small>CONCEPTUAL INTERFACE / 04</small>
+                        <div class="case-screen-head">✳ <span>•••</span></div>
+                        <div class="screen-lines"><i></i><i></i><i></i></div>
+                        <div class="screen-panels"><i></i><i></i><i></i></div>
+                        <div class="screen-chart">▁▂▃▂▄▃▅▄▆▅▇</div>
+                    </div>
+                    <span class="cover-label">ENTERPRISE / DOCUMENTS &nbsp; / &nbsp; CONCEPT</span></div>
+                <div class="case-body">
+                    <div class="project-number">04 / ENTERPRISE / DOCUMENTS</div>
+                    <h3><span data-en="Document management" data-es="Gestión documental">Document management</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Organize documents and approval workflows."
+                                      data-es="Organizar documentos y flujos de aprobación.">Organize documents and approval workflows.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCIÓN">SOLUTION</span></dt>
+                            <dd><span data-en="Administrative modules supporting document management and versioning."
+                                      data-es="Módulos administrativos para gestión documental y versionamiento.">Administrative modules supporting document management and versioning.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACIÓN">MY ROLE</span></dt>
+                            <dd><span data-en="Application development and workflow implementation."
+                                      data-es="Desarrollo de aplicaciones e implementación de flujos.">Application development and workflow implementation.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">Java · Spring Boot · React · MongoDB</div>
+                    <div class="case-architecture">INTERFACE → WORKFLOW → DATA</div>
+                </div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover cover-4">
+                    <div class="case-screen"><small>CONCEPTUAL INTERFACE / 05</small>
+                        <div class="case-screen-head">✳ <span>•••</span></div>
+                        <div class="screen-lines"><i></i><i></i><i></i></div>
+                        <div class="screen-panels"><i></i><i></i><i></i></div>
+                        <div class="screen-chart">▁▂▃▂▄▃▅▄▆▅▇</div>
+                    </div>
+                    <span class="cover-label">COMMERCE / MICROSERVICES &nbsp; / &nbsp; CONCEPT</span></div>
+                <div class="case-body">
+                    <div class="project-number">05 / COMMERCE / MICROSERVICES</div>
+                    <h3><span data-en="Commercial platforms"
+                              data-es="Plataformas comerciales">Commercial platforms</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Connect commercial applications with modular services."
+                                      data-es="Conectar aplicaciones comerciales con servicios modulares.">Connect commercial applications with modular services.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCIÓN">SOLUTION</span></dt>
+                            <dd><span
+                                    data-en="Administrative systems and online stores powered by APIs and microservices."
+                                    data-es="Sistemas administrativos y tiendas en línea con APIs y microservicios.">Administrative systems and online stores powered by APIs and microservices.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACIÓN">MY ROLE</span></dt>
+                            <dd><span data-en="Full Stack development and API integration."
+                                      data-es="Desarrollo Full Stack e integración de APIs.">Full Stack development and API integration.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">Java · Spring Boot · GraphQL · React</div>
+                    <div class="case-architecture">WEB → GRAPHQL → MICROSERVICES</div>
+                </div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover app-cover"><img src="images/project/diario_de_oracion.jpg" alt="Mi Diario de Oración" loading="lazy"></div>
+                <div class="case-body">
+                    <div class="project-number">06 / PERSONAL / MOBILE</div>
+                    <h3><span data-en="My Prayer Journal" data-es="Mi Diario de Oración">My Prayer Journal</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Organize prayers and build a daily devotional habit."
+                                      data-es="Organizar las oraciones y cultivar un h?bito devocional diario.">Organize prayers and build a daily devotional habit.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCI?N">SOLUTION</span></dt>
+                            <dd><span data-en="A personal journal for requests, reflections and gratitude."
+                                      data-es="Un diario personal para peticiones, reflexiones y gratitud.">A personal journal for requests, reflections and gratitude.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACI?N">MY ROLE</span></dt>
+                            <dd><span data-en="Independent development." data-es="Desarrollo independiente.">Independent development.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">Android nativo</div>
+                    <a class="case-link"
+                       href="https://play.google.com/store/apps/details?id=com.lightandtruth.midiariodeoracion"
+                       target="_blank" rel="noopener noreferrer"><span data-en="View on Google Play"
+                                                                       data-es="Ver en Google Play">View on Google Play</span>
+                        ></a></div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover app-cover"><img src="images/project/memoriza_la_biblia.jpg" alt="Memoriza la Biblia" loading="lazy"></div>
+                <div class="case-body">
+                    <div class="project-number">07 / PERSONAL / MOBILE</div>
+                    <h3><span data-en="Memorize the Bible" data-es="Memoriza la Biblia">Memorize the Bible</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Make Bible verse memorization consistent and engaging."
+                                      data-es="Facilitar la memorizaci?n constante de vers?culos b?blicos.">Make Bible verse memorization consistent and engaging.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCI?N">SOLUTION</span></dt>
+                            <dd><span data-en="Daily sessions, spaced repetition, themed plans and progress tracking."
+                                      data-es="Sesiones diarias, repetici?n espaciada, planes tem?ticos y seguimiento del progreso.">Daily sessions, spaced repetition, themed plans and progress tracking.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACI?N">MY ROLE</span></dt>
+                            <dd><span data-en="Independent development." data-es="Desarrollo independiente.">Independent development.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">React Native ? Expo</div>
+                    <a class="case-link"
+                       href="https://play.google.com/store/apps/details?id=com.lightandtruth.memorizalabiblia"
+                       target="_blank" rel="noopener noreferrer"><span data-en="View on Google Play"
+                                                                       data-es="Ver en Google Play">View on Google Play</span>
+                        ></a></div>
+            </article>
+            <article class="case-card reveal">
+                <div class="case-cover app-cover"><img src="images/project/cotigo.jpg" alt="CotiGo" loading="lazy"></div>
+                <div class="case-body">
+                    <div class="project-number">08 / PERSONAL / MOBILE</div>
+                    <h3><span data-en="CotiGo" data-es="CotiGo">CotiGo</span></h3>
+                    <dl>
+                        <div>
+                            <dt><span data-en="CHALLENGE" data-es="RETO">CHALLENGE</span></dt>
+                            <dd><span data-en="Help small businesses create and share quotes from a phone."
+                                      data-es="Ayudar a peque?os negocios a crear y compartir cotizaciones desde el m?vil.">Help small businesses create and share quotes from a phone.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="SOLUTION" data-es="SOLUCI?N">SOLUTION</span></dt>
+                            <dd><span
+                                    data-en="Professional quotes with automatic calculations, catalogs and PDF sharing."
+                                    data-es="Cotizaciones profesionales con c?lculos autom?ticos, cat?logos y env?o en PDF.">Professional quotes with automatic calculations, catalogs and PDF sharing.</span>
+                            </dd>
+                        </div>
+                        <div>
+                            <dt><span data-en="MY ROLE" data-es="MI PARTICIPACI?N">MY ROLE</span></dt>
+                            <dd><span data-en="Independent development." data-es="Desarrollo independiente.">Independent development.</span>
+                            </dd>
+                        </div>
+                    </dl>
+                    <div class="case-tech">React Native ? Expo</div>
+                    <a class="case-link" href="https://play.google.com/store/apps/details?id=com.lightandtruth.cotigo"
+                       target="_blank" rel="noopener noreferrer"><span data-en="View on Google Play"
+                                                                       data-es="Ver en Google Play">View on Google Play</span>
+                        ></a></div>
+            </article>
+        </div>
+        <p class="disclaimer"><span
+                data-en="Interfaces are conceptual illustrations. No confidential client information is shown."
+                data-es="Las interfaces son ilustraciones conceptuales. No se muestra información confidencial de clientes.">Interfaces are conceptual illustrations. No confidential client information is shown.</span>
+        </p></section>
+    <section class="section wrap" id="experience">
+        <div class="section-index">04 / EXPERIENCE <span></span></div>
+        <div class="experience-grid">
+            <div class="reveal">
+                <div class="kicker">THE JOURNEY <span>✳</span></div>
+                <h2><span data-en="Experience shaped by"
+                          data-es="Experiencia construida con">Experience shaped by</span> <em><span
+                        data-en="curiosity." data-es="curiosidad.">curiosity.</span></em></h2>
+                <p><span
+                        data-en="Six years of professional and freelance work across mobile, web and enterprise technology."
+                        data-es="Seis años de trabajo profesional y freelance en tecnología móvil, web y empresarial.">Six years of professional and freelance work across mobile, web and enterprise technology.</span>
+                </p></div>
+            <div class="timeline job-timeline reveal">
+                <details open>
+                    <summary><span class="job-date">JUN 2026 — NOV 2026</span><strong>LIBELULASOFT CÍA.
+                        LTDA.</strong><span><span data-en="Android & iOS Mobile Developer"
+                                                  data-es="Desarrollador móvil Android e iOS">Android & iOS Mobile Developer</span></span><b>+</b>
+                    </summary>
+                    <div class="job-detail"><p><span
+                            data-en="Native banking applications, secure authentication and sessions, REST and transactional services, sensitive data handling, MVVM and Clean Architecture, unit and integration tests, and store preparation."
+                            data-es="Aplicaciones bancarias nativas, autenticación y sesiones seguras, servicios REST y transaccionales, manejo de datos sensibles, MVVM y Clean Architecture, pruebas unitarias y de integración, y preparación para tiendas.">Native banking applications, secure authentication and sessions, REST and transactional services, sensitive data handling, MVVM and Clean Architecture, unit and integration tests, and store preparation.</span>
+                    </p>
+                        <div class="case-tech">Java · Kotlin · Swift · REST · MVVM</div>
+                        <div class="job-visual">◫ &nbsp; iOS &nbsp; ↔ &nbsp; ANDROID</div>
+                    </div>
+                </details>
+                <details>
+                    <summary><span class="job-date">DEC 2022 — DEC 2025</span><strong>EMPRESA ELÉCTRICA QUITO
+                        (EEQ)</strong><span><span data-en="Software Technician" data-es="Técnico de software">Software Technician</span></span><b>+</b>
+                    </summary>
+                    <div class="job-detail"><p><span
+                            data-en="Enterprise financial systems, budget reform automation, APIs and role-based access, Oracle and PostgreSQL integration, financial reports and Linux deployment."
+                            data-es="Sistemas financieros empresariales, automatización de reformas presupuestarias, APIs y acceso por roles, integración de Oracle y PostgreSQL, reportes financieros y despliegue en Linux.">Enterprise financial systems, budget reform automation, APIs and role-based access, Oracle and PostgreSQL integration, financial reports and Linux deployment.</span>
+                    </p>
+                        <div class="case-tech">NestJS · Next.js · React · Oracle · PostgreSQL · Docker · Nginx</div>
+                        <div class="job-visual">▤ &nbsp; DASHBOARD &nbsp; ↔ &nbsp; DATA</div>
+                    </div>
+                </details>
+                <details>
+                    <summary><span class="job-date">JUL 2021 — NOV 2022</span><strong>MIRANDASOFT
+                        S.A.S.</strong><span><span data-en="Full Stack Developer" data-es="Desarrollador Full Stack">Full Stack Developer</span></span><b>+</b>
+                    </summary>
+                    <div class="job-detail"><p><span
+                            data-en="Commercial applications and microservices, GraphQL APIs, administrative systems and online stores, electronic invoicing integration, document versioning and approval workflows."
+                            data-es="Aplicaciones comerciales y microservicios, APIs GraphQL, sistemas administrativos y tiendas en línea, integración de facturación electrónica, versionamiento documental y flujos de aprobación.">Commercial applications and microservices, GraphQL APIs, administrative systems and online stores, electronic invoicing integration, document versioning and approval workflows.</span>
+                    </p>
+                        <div class="case-tech">Java · Spring Boot · React · GraphQL · MongoDB</div>
+                        <div class="job-visual">◈ &nbsp; COMMERCE &nbsp; ↔ &nbsp; SERVICES</div>
+                    </div>
+                </details>
+                <details>
+                    <summary><span class="job-date">BEFORE JUL 2021</span><strong>FREELANCE</strong><span><span
+                            data-en="Software Developer"
+                            data-es="Desarrollador de software">Software Developer</span></span><b>+</b></summary>
+                    <div class="job-detail"><p><span
+                            data-en="The beginning of my professional journey, developing independent software projects."
+                            data-es="El inicio de mi trayectoria profesional mediante el desarrollo de proyectos independientes.">The beginning of my professional journey, developing independent software projects.</span>
+                    </p>
+                        <div class="case-tech">INDEPENDENT PROJECTS</div>
+                        <div class="job-visual">⌘ &nbsp; INDEPENDENT PROJECTS</div>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="section alt" id="architecture">
+        <div class="wrap">
+            <div class="section-index">05 / HOW I BUILD SOFTWARE <span></span></div>
+            <div class="section-heading reveal">
+                <div>
+                    <div class="kicker">CONNECTED BY DESIGN <span>✳</span></div>
+                    <h2><span data-en="How I build" data-es="Cómo construyo">How I build</span><br><em>software.</em>
+                    </h2></div>
+                <p><span data-en="From the first interaction to deployment, each layer has a purpose."
+                         data-es="Desde la primera interacción hasta el despliegue, cada capa tiene un propósito.">From the first interaction to deployment, each layer has a purpose.</span>
+                </p></div>
+            <div class="architecture reveal">
+                <div tabindex="0"><b>◫</b><strong><span data-en="Web & mobile" data-es="Web y móvil">Web & mobile</span></strong><span>↗</span>
+                </div>
+                <div tabindex="0"><b>{ }</b><strong><span data-en="Secure APIs"
+                                                          data-es="APIs seguras">Secure APIs</span></strong><span>↗</span>
+                </div>
+                <div tabindex="0"><b>◇</b><strong><span data-en="Business services" data-es="Servicios de negocio">Business services</span></strong><span>↗</span>
+                </div>
+                <div tabindex="0"><b>▤</b><strong><span data-en="Databases"
+                                                        data-es="Bases de datos">Databases</span></strong><span>↗</span>
+                </div>
+                <div tabindex="0"><b>☁</b><strong><span data-en="Infrastructure" data-es="Infraestructura">Infrastructure</span></strong><span>↗</span>
+                </div>
+            </div>
+            <div class="architecture-notes"><span>✳ &nbsp; Security & authentication</span><span>✳ &nbsp; Clean Architecture</span><span>✳ &nbsp; Microservices</span><span>✳ &nbsp; System integration</span><span>✳ &nbsp; Software quality</span><span>✳ &nbsp; Deployment automation</span><span>✳ &nbsp; Maintainability & scalability</span>
+            </div>
+        </div>
+    </section>
+    <section class="section wrap" id="education">
+        <div class="section-index">06 / EDUCATION & LANGUAGES <span></span></div>
+        <div class="info-grid reveal">
+            <article>
+                <div class="kicker"><span data-en="EDUCATION" data-es="FORMACIÓN">EDUCATION</span> <span>✳</span></div>
+                <h3>Instituto Universitario Cordillera</h3>
+                <p><span data-en="Technology in Systems Analysis" data-es="Tecnología en Análisis de Sistemas">Technology in Systems Analysis</span>
+                </p></article>
+            <article>
+                <div class="kicker"><span data-en="LANGUAGES" data-es="IDIOMAS">LANGUAGES</span> <span>✳</span></div>
+                <h3><span data-en="Spanish" data-es="Español">Spanish</span> <small><span data-en="NATIVE"
+                                                                                          data-es="NATIVO">NATIVE</span></small>
+                </h3>
+                <h3><span data-en="English" data-es="Inglés">English</span> <small><span data-en="ADVANCED"
+                                                                                         data-es="AVANZADO">ADVANCED</span></small>
+                </h3></article>
+        </div>
+    </section>
+    <section class="section wrap" id="contact">
+        <div class="contact-panel reveal">
+            <div>
+                <div class="kicker"><b class="dot"></b> HAVE A PROJECT IN MIND?</div>
+                <h2>Let's build<br>something <em>great</em><br>together<span>.</span></h2>
+                <p><span
+                        data-en="Available immediately for remote or on-site opportunities. Have a project or an opportunity in mind? Let’s talk."
+                        data-es="Disponibilidad inmediata para oportunidades remotas o presenciales. ¿Tienes un proyecto o una oportunidad? Hablemos.">Available immediately for remote or on-site opportunities. Have a project or an opportunity in mind? Let’s talk.</span>
+                </p>
+                <div class="availability"><b class="dot"></b> OPEN TO WORK <span>QUITO, ECUADOR · UTC−5</span></div>
+                <a class="contact-email" href="mailto:brianmarquez3003@gmail.com">brianmarquez3003@gmail.com &nbsp;
+                    ↗</a>
+                <div class="contact-phone"><a href="tel:+593987357265">+593 98 735 7265 ↗</a></div>
+                <div class="socials"><a href="https://github.com/brimar3003" target="_blank" rel="noopener">GITHUB ↗</a><a
+                        href="https://linkedin.com/in/bryan-punina-67801b212/" target="_blank" rel="noopener">LINKEDIN
+                    ↗</a></div>
+            </div>
+            <form class="contact-form">
+                <div class="form-heading">START A CONVERSATION <span>✳</span></div>
+                <label>Your name<input name="name" autocomplete="name" placeholder="Jane Smith" required></label><label>Your email<input
+                    type="email" name="email" autocomplete="email" placeholder="jane@example.com" required></label><label>Tell me about your project<textarea
+                    name="message" placeholder="A little about your idea..." required></textarea></label>
+                <button type="submit"><span data-en="Open email app" data-es="Abrir aplicación de correo">Open email app</span> <span>↗</span></button>
+                <small data-en="Your email app will open with your message ready to send." data-es="Se abrirá tu aplicación de correo con el mensaje listo para enviar.">Your email app will open with your message ready to send.</small></form>
+        </div>
+    </section>
+</main>
+<footer class="footer wrap"><a href="#home">BP<span>.</span></a>
+    <p>© 2026 BRYAN ERNESTO PUNINA MARQUEZ</p><a href="#home">BACK TO TOP ↑</a>
+</footer>
+<script src="js/portfolio.js"></script>
+</body>
 </html>
